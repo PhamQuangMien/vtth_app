@@ -1,13 +1,18 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 2,
+  "versionName": "1.0.1",
   "packageId": "vn.vtth.vtth_kho",
   "artifactName": "vtth-kho-1.0.1.apk",
   "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.1/vtth-kho-1.0.1.apk",
-  "sha256": "f8b70a97b19c73a83f14847bd809293252ff399b026ce4b4d308564bd5d55f61",
+  "sha256": "1a4c56aad9558accad12461dce0543a3c3dd338a05355074a6b7923f297c8021",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Bản thử nghiệm kiểm tra hộp thoại cập nhật."
+    "Thêm chức năng kiểm tra và cập nhật phiên bản trực tiếp từ GitHub.",
+    "Tải APK, xác minh SHA-256 trước khi mở trình cài đặt.",
+    "Thêm menu tài khoản: kiểm tra cập nhật, đổi máy chủ, đăng xuất.",
+    "Hiển thị banner khi có bản cập nhật mới và kiểm tra cập nhật ngay ở màn hình đăng nhập.",
+    "Sửa lỗi bố cục danh sách kho và danh sách vị trí bị trống.",
+    "Giữ nguyên cập nhật ảnh, vị trí, hạng mục và hàng đợi ngoại tuyến."
   ],
   "publishedAt": "2026-12-10"
 }
