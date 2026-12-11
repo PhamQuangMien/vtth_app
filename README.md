@@ -5,32 +5,32 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.1** (versionCode 2), cho Android 7 trở lên.
-- Bản 1.0.1 dùng để kiểm thử nội bộ; khi phát hành chính thức cần cấu hình khóa ký riêng.
+- Bản hiện tại: **1.0.2** (versionCode 3), cho Android 7 trở lên.
+- APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản này dùng khóa debug để kiểm thử nội bộ.
 
 ## Chức năng
 
 - Đăng nhập bằng tài khoản được phân quyền, chỉ thấy kho được giao.
 - Xem và cập nhật ảnh bìa kho, ảnh từng vị trí.
 - Cập nhật tên/mô tả vị trí và đánh giá hiện trường.
-- Chọn hạng mục lưu trữ theo cây danh mục, có tìm kiếm và ghi chú vị trí đang lưu.
+- Chọn hạng mục lưu trữ theo cây danh mục tổng hợp, có tìm kiếm và ghi chú vị trí đang lưu.
 - Hàng đợi ngoại tuyến: ghi chú, hạng mục và ảnh được lưu trên máy rồi tự đồng bộ khi có mạng.
-- Kiểm tra và cập nhật phiên bản trực tiếp từ GitHub.
+- Tra cứu danh mục vật tư tổng hợp và kiểm tra cập nhật trong **Cấu hình**.
 
 ## Cơ chế cập nhật
 
-App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bản đang cài. Khi có bản mới, app tải APK từ GitHub Releases, kiểm tra mã SHA-256 rồi mở trình cài đặt của Android. Địa chỉ tải chỉ chấp nhận HTTPS thuộc tên miền GitHub.
+App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bản đang cài. Khi có bản mới, app tải APK từ GitHub Releases, kiểm tra mã SHA-256 rồi mở trình cài đặt của Android. Địa chỉ tải chỉ chấp nhận HTTPS thuộc tên miền GitHub. Chức năng kiểm tra cập nhật nằm trong **Cấu hình**.
 
 ## Cài đặt
 
 1. Tải APK từ mục Releases.
 2. Mở tệp và cho phép cài đặt từ nguồn không xác định nếu Android yêu cầu.
-3. Cấu hình địa chỉ API máy chủ nội bộ khi mở app lần đầu.
+3. Địa chỉ API máy chủ nội bộ được cố định khi build; liên hệ quản trị để nhận bản cài phù hợp.
 
 ## Quyền riêng tư
 
-App không dùng dịch vụ phân tích hay quảng cáo. Token đăng nhập được lưu trong kho bảo mật của thiết bị. Dữ liệu hiện trường chỉ gửi tới máy chủ API do người dùng cấu hình.
+App không dùng dịch vụ phân tích hay quảng cáo. Token đăng nhập được lưu trong kho bảo mật của thiết bị. Dữ liệu hiện trường chỉ gửi tới máy chủ API nội bộ do đơn vị cấu hình khi build.
 
 ## Phạm vi repository
 
-Repository này chỉ công bố README và `update.json`. Mã nguồn, tài liệu nội bộ và khóa ký không được công bố. Các tệp APK được đính kèm trong GitHub Releases, không đưa vào lịch sử Git.
+Repository này chỉ công bố README và `update.json`. Mã nguồn, tài liệu nội bộ, khóa ký và mật khẩu không được công bố. Các tệp APK được đính kèm trong GitHub Releases, không đưa vào lịch sử Git.
