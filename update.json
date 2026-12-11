@@ -1,18 +1,15 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "vtth-kho-1.0.2.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.2/vtth-kho-1.0.2.apk",
-  "sha256": "7f5bf49f27709fca76fe0869e881ccbc39c8a24bca8310b2c4a399cf2daebd7b",
+  "artifactName": "vtth-kho-1.0.3.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.3/vtth-kho-1.0.3.apk",
+  "sha256": "07b45a053e62a813f4dfcf54f629f0f22f7c09e699334f13dfa7a3351911b1a9",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Giảm dung lượng APK từ 52,8 MB xuống 18,3 MB; APK chỉ dành cho thiết bị arm64.",
-    "Chuyển chức năng kiểm tra cập nhật vào phân hệ Cấu hình.",
-    "Ẩn cấu hình địa chỉ máy chủ; địa chỉ API được cố định khi build.",
-    "Thêm màn danh mục vật tư tổng hợp để tra cứu và kiểm thử.",
-    "Giữ nguyên cập nhật ảnh, vị trí, hạng mục và hàng đợi ngoại tuyến.",
-    "Sửa lỗi bố cục danh sách kho và danh sách vị trí."
+    "Cập nhật địa chỉ máy chủ API nội bộ cho bản cài hiện trường.",
+    "Giữ nguyên các cải tiến dung lượng, Cấu hình và danh mục tổng hợp của bản 1.0.2.",
+    "Không thay đổi chức năng cập nhật ảnh, vị trí, hạng mục và hàng đợi ngoại tuyến."
   ],
   "publishedAt": "2026-12-11"
 }
