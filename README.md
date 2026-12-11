@@ -1,25 +1,26 @@
-# VTTH Kho
+# Lighting WareHouse
 
 Ứng dụng Android hỗ trợ cập nhật hiện trường kho vật tư thu hồi: ảnh kho, ảnh vị trí, mô tả, đánh giá và hạng mục lưu trữ. App là công cụ hỗ trợ hiện trường, không thay thế giao diện quản trị kho trên PC.
 
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.3** (versionCode 4), cho Android 7 trở lên.
+- Bản hiện tại: **1.0.4** (versionCode 5), cho Android 7 trở lên.
 - APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản này dùng khóa debug để kiểm thử nội bộ.
 
 ## Chức năng
 
 - Đăng nhập bằng tài khoản được phân quyền, chỉ thấy kho được giao.
 - Xem và cập nhật ảnh bìa kho, ảnh từng vị trí.
-- Cập nhật tên/mô tả vị trí và đánh giá hiện trường.
+- Cập nhật tên/mô tả vị trí và đánh giá hiện trường; bấm **Cập nhật** ở đầu trang để lưu, không tự lưu khi đang nhập.
 - Chọn hạng mục lưu trữ theo cây danh mục tổng hợp, có tìm kiếm và ghi chú vị trí đang lưu.
 - Hàng đợi ngoại tuyến: ghi chú, hạng mục và ảnh được lưu trên máy rồi tự đồng bộ khi có mạng.
-- Tra cứu danh mục vật tư tổng hợp và kiểm tra cập nhật trong **Cấu hình**.
+- Thanh menu dưới gồm **Kho**, **Đồng bộ**, **Tài khoản**.
+- Tra cứu danh mục vật tư tổng hợp và kiểm tra cập nhật trong **Tài khoản**.
 
 ## Cơ chế cập nhật
 
-App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bản đang cài. Khi có bản mới, app tải APK từ GitHub Releases, kiểm tra mã SHA-256 rồi mở trình cài đặt của Android. Địa chỉ tải chỉ chấp nhận HTTPS thuộc tên miền GitHub. Chức năng kiểm tra cập nhật nằm trong **Cấu hình**.
+App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bản đang cài. Khi có bản mới, app tải APK từ GitHub Releases, kiểm tra mã SHA-256 rồi mở trình cài đặt của Android. Địa chỉ tải chỉ chấp nhận HTTPS thuộc tên miền GitHub. Chức năng kiểm tra cập nhật nằm trong **Tài khoản**.
 
 ## Cài đặt
 

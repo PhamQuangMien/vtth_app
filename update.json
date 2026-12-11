@@ -1,15 +1,16 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "vtth-kho-1.0.3.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.3/vtth-kho-1.0.3.apk",
-  "sha256": "07b45a053e62a813f4dfcf54f629f0f22f7c09e699334f13dfa7a3351911b1a9",
+  "artifactName": "lighting-warehouse-1.0.4.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.4/lighting-warehouse-1.0.4.apk",
+  "sha256": "c8148a2569bd889e66add43d02a95a610ce5b5347f455cd110d45a2b80a1d81f",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Cập nhật địa chỉ máy chủ API nội bộ cho bản cài hiện trường.",
-    "Giữ nguyên các cải tiến dung lượng, Cấu hình và danh mục tổng hợp của bản 1.0.2.",
-    "Không thay đổi chức năng cập nhật ảnh, vị trí, hạng mục và hàng đợi ngoại tuyến."
+    "Đổi tên ứng dụng thành Lighting WareHouse.",
+    "Bỏ tự lưu mô tả/đánh giá; thêm nút Cập nhật ở đầu trang cập nhật vị trí kho.",
+    "Thêm thanh menu dưới: Kho, Đồng bộ, Tài khoản.",
+    "Giữ nguyên địa chỉ máy chủ và các chức năng hiện có."
   ],
   "publishedAt": "2026-12-11"
 }
