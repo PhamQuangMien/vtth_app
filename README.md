@@ -5,13 +5,14 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.4** (versionCode 5), cho Android 7 trở lên.
+- Bản hiện tại: **1.0.5** (versionCode 6), cho Android 7 trở lên.
 - APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản này dùng khóa debug để kiểm thử nội bộ.
 
 ## Chức năng
 
 - Đăng nhập bằng tài khoản được phân quyền, chỉ thấy kho được giao.
-- Xem và cập nhật ảnh bìa kho, ảnh từng vị trí.
+- Xem và cập nhật ảnh bìa kho.
+- Vị trí kho hỗ trợ **nhiều ảnh**: chuyển slide, xem thumbnail, mở popup xem tất cả ảnh và xóa từng ảnh.
 - Cập nhật tên/mô tả vị trí và đánh giá hiện trường; bấm **Cập nhật** ở đầu trang để lưu, không tự lưu khi đang nhập.
 - Chọn hạng mục lưu trữ theo cây danh mục tổng hợp, có tìm kiếm và ghi chú vị trí đang lưu.
 - Hàng đợi ngoại tuyến: ghi chú, hạng mục và ảnh được lưu trên máy rồi tự đồng bộ khi có mạng.
@@ -27,6 +28,7 @@ App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bả
 1. Tải APK từ mục Releases.
 2. Mở tệp và cho phép cài đặt từ nguồn không xác định nếu Android yêu cầu.
 3. Địa chỉ API máy chủ nội bộ được cố định khi build; liên hệ quản trị để nhận bản cài phù hợp.
+4. Tính năng nhiều ảnh vị trí cần máy chủ API đã cập nhật bản website tương ứng; bản API cũ vẫn hiển thị được một ảnh đại diện.
 
 ## Quyền riêng tư
 
