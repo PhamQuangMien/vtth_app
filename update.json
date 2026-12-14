@@ -1,15 +1,15 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
+  "versionCode": 11,
+  "versionName": "1.0.10",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.9.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.9/lighting-warehouse-1.0.9.apk",
-  "sha256": "ac264606c58657496b4edfddb53f4445085219e633c8e862bca81c542f8bed65",
+  "artifactName": "lighting-warehouse-1.0.10.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.10/lighting-warehouse-1.0.10.apk",
+  "sha256": "2e59c075d526caeeacbd9af9490fa2d6dc59882c0c08eb79d67f6ef837eba0c0",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Khôi phục nút Cập nhật ngay trong hộp thoại cập nhật GitHub.",
-    "Sửa tràn hàng nút trên màn hẹp; tiếp tục cân khoảng thở.",
-    "Giữ giao diện xanh–trắng, đăng nhập offline và hàng đợi đồng bộ."
+    "Sửa tiêu đề 3 tab bị khuất dưới thanh trạng thái; thêm SafeArea và icon tối.",
+    "Sửa lời chào bị cắt/chức danh; thu gọn FAB Thêm vị trí.",
+    "Tinh chỉnh khoảng cách search đến danh sách; giữ giao diện xanh–trắng."
   ],
   "publishedAt": "2026-12-14"
 }
