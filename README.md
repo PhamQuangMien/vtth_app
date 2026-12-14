@@ -5,12 +5,13 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.6** (versionCode 7), cho Android 7 trở lên.
+- Bản hiện tại: **1.0.7** (versionCode 8), cho Android 7 trở lên.
 - APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản này dùng khóa debug để kiểm thử nội bộ.
 
 ## Chức năng
 
 - Đăng nhập bằng tài khoản được phân quyền, chỉ thấy kho được giao.
+- Giao diện mobile xanh–trắng dạng sóng nước, thẻ bo tròn, thanh điều hướng dưới; tối ưu thao tác một tay.
 - Khi không kết nối được máy chủ, vẫn mở được app bằng tài khoản được cấp để kiểm tra cập nhật; dữ liệu kho, vị trí và danh mục không tải ở chế độ offline.
 - Xem và cập nhật ảnh bìa kho.
 - Vị trí kho hỗ trợ **nhiều ảnh**: chuyển slide, xem thumbnail, mở popup xem tất cả ảnh và xóa từng ảnh.
