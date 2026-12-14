@@ -1,15 +1,15 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.5.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.5/lighting-warehouse-1.0.5.apk",
-  "sha256": "2e1d04650b556e215c1cae8eeae959988b5e673c6a884c38a97718527698fd7f",
+  "artifactName": "lighting-warehouse-1.0.6.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.6/lighting-warehouse-1.0.6.apk",
+  "sha256": "2b8d0bb505b9cef261cab1ace91660126b32f1bfcb77d5c6b8e5fe73b96d3611",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Vị trí kho hỗ trợ nhiều ảnh: slide, thumbnail và xem tất cả ảnh trong popup.",
-    "Thêm nhiều ảnh từ thư viện; xóa từng ảnh đang xem.",
-    "Giữ nguyên nút Cập nhật, thanh menu dưới và các chức năng hiện có."
+    "Đăng nhập offline bằng tài khoản được cấp khi không kết nối được máy chủ.",
+    "Tự kiểm tra lại tài khoản với máy chủ khi có kết nối.",
+    "Không tải dữ liệu kho, vị trí, danh mục khi offline; vẫn kiểm tra cập nhật từ GitHub."
   ],
-  "publishedAt": "2026-12-11"
+  "publishedAt": "2026-12-14"
 }
