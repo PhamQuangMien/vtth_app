@@ -1,15 +1,15 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
+  "versionCode": 12,
+  "versionName": "1.0.11",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.10.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.10/lighting-warehouse-1.0.10.apk",
-  "sha256": "2e59c075d526caeeacbd9af9490fa2d6dc59882c0c08eb79d67f6ef837eba0c0",
+  "artifactName": "lighting-warehouse-1.0.11.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.11/lighting-warehouse-1.0.11.apk",
+  "sha256": "5449cada18dc7a1d31afdb09c05bd93db8b2d9ca621c6b15a64b762c3a9c96a4",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Sửa tiêu đề 3 tab bị khuất dưới thanh trạng thái; thêm SafeArea và icon tối.",
-    "Sửa lời chào bị cắt/chức danh; thu gọn FAB Thêm vị trí.",
-    "Tinh chỉnh khoảng cách search đến danh sách; giữ giao diện xanh–trắng."
+    "Sửa lỗi AppCard không áp dụng padding: text không còn sát viền/góc bo.",
+    "Nút Đồng bộ tự co chữ trên màn hẹp; giữ SafeArea, status bar và FAB.",
+    "Giữ giao diện xanh–trắng, đăng nhập offline và hàng đợi đồng bộ."
   ],
   "publishedAt": "2026-12-14"
 }
