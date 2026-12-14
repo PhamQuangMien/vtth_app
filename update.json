@@ -1,15 +1,15 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.7.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.7/lighting-warehouse-1.0.7.apk",
-  "sha256": "70ae326585fca514c989e2364b0fe3a825e3958f586d966baba7ec9f44d7a783",
+  "artifactName": "lighting-warehouse-1.0.8.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.8/lighting-warehouse-1.0.8.apk",
+  "sha256": "d5bed1e114386d4758b6a743eed287f4e01a1b840ad1a6659a138135ebf6f60b",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Giao diện mobile mới: xanh–trắng, sóng nước, thẻ bo tròn và thanh điều hướng dưới.",
-    "Thiết kế lại đăng nhập, kho, chi tiết kho, vị trí, đồng bộ và tài khoản.",
-    "Giữ nguyên đăng nhập offline, kiểm tra lại tài khoản khi có kết nối và hàng đợi đồng bộ."
+    "Điều chỉnh khoảng thở: gutter 18px, padding card 16px, pill và nút thoáng hơn.",
+    "Giữ giao diện xanh–trắng, sóng nước và thanh điều hướng dưới.",
+    "Giữ nguyên đăng nhập offline, kiểm tra tài khoản và hàng đợi đồng bộ."
   ],
   "publishedAt": "2026-12-14"
 }
