@@ -1,14 +1,14 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
+  "versionCode": 13,
+  "versionName": "1.0.12",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.11.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.11/lighting-warehouse-1.0.11.apk",
-  "sha256": "5449cada18dc7a1d31afdb09c05bd93db8b2d9ca621c6b15a64b762c3a9c96a4",
+  "artifactName": "lighting-warehouse-1.0.12.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.12/lighting-warehouse-1.0.12.apk",
+  "sha256": "f281b5ddbf6ee6555b17ec8c719afbf37e88b6a4a73945e5e3498809d7a2e707",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Sửa lỗi AppCard không áp dụng padding: text không còn sát viền/góc bo.",
-    "Nút Đồng bộ tự co chữ trên màn hẹp; giữ SafeArea, status bar và FAB.",
+    "Tăng cỡ chữ mobile 12%: body khoảng 14px, phụ 12px, nhãn 11px.",
+    "Áp dụng scale chữ một lần trên nền hệ thống; giữ bố cục và khoảng thở.",
     "Giữ giao diện xanh–trắng, đăng nhập offline và hàng đợi đồng bộ."
   ],
   "publishedAt": "2026-12-14"
