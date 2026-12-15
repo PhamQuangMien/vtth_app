@@ -1,15 +1,15 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
+  "versionCode": 15,
+  "versionName": "1.0.14",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.13.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.13/lighting-warehouse-1.0.13.apk",
-  "sha256": "9ca64fed22209a76e39cc91e5d000ffc4f20cc7f8722da7765e98f11af9310e8",
+  "artifactName": "lighting-warehouse-1.0.14.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.14/lighting-warehouse-1.0.14.apk",
+  "sha256": "74b541c4e23cb50febf68043b05b799c1aea9c201138a87bd89fdfa8bcf325cc",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Tăng cỡ chữ mobile lên 1.18×: body khoảng 14.75px, phụ 12.7px, nhãn 11.8px.",
-    "Giữ bố cục, khoảng thở, SafeArea và tự scale theo cỡ chữ hệ thống.",
-    "Giữ giao diện xanh–trắng, đăng nhập offline và hàng đợi đồng bộ."
+    "Thêm nút Kiểm tra cập nhật ngay trên màn đăng nhập, dùng được trước khi đăng nhập.",
+    "Bỏ đăng nhập bằng tài khoản offline cục bộ; đăng nhập bằng tài khoản được cấp.",
+    "Gọn các ghi chú dài dòng; giữ nguyên luồng kho, đồng bộ và hàng đợi."
   ],
-  "publishedAt": "2026-12-14"
+  "publishedAt": "2026-12-15"
 }

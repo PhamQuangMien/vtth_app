@@ -5,14 +5,14 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.13** (versionCode 14), cho Android 7 trở lên.
+- Bản hiện tại: **1.0.14** (versionCode 15), cho Android 7 trở lên.
 - APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản này dùng khóa debug để kiểm thử nội bộ.
 
 ## Chức năng
 
 - Đăng nhập bằng tài khoản được phân quyền, chỉ thấy kho được giao.
 - Giao diện mobile xanh–trắng dạng sóng nước, thẻ bo tròn, thanh điều hướng dưới; tối ưu thao tác một tay.
-- Khi không kết nối được máy chủ, vẫn mở được app bằng tài khoản được cấp để kiểm tra cập nhật; dữ liệu kho, vị trí và danh mục không tải ở chế độ offline.
+- Khi không kết nối được máy chủ, màn đăng nhập vẫn có nút **Kiểm tra cập nhật** để tải bản mới; dữ liệu kho, vị trí và danh mục không tải ở chế độ offline.
 - Xem và cập nhật ảnh bìa kho.
 - Vị trí kho hỗ trợ **nhiều ảnh**: chuyển slide, xem thumbnail, mở popup xem tất cả ảnh và xóa từng ảnh.
 - Cập nhật tên/mô tả vị trí và đánh giá hiện trường; bấm **Cập nhật** ở đầu trang để lưu, không tự lưu khi đang nhập.
@@ -23,7 +23,7 @@
 
 ## Cơ chế cập nhật
 
-App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bản đang cài. Khi có bản mới, app tải APK từ GitHub Releases, kiểm tra mã SHA-256 rồi mở trình cài đặt của Android. Địa chỉ tải chỉ chấp nhận HTTPS thuộc tên miền GitHub. Chức năng kiểm tra cập nhật nằm trong **Tài khoản** và vẫn dùng được khi máy chủ nội bộ không kết nối nếu thiết bị có Internet.
+App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bản đang cài. Khi có bản mới, app tải APK từ GitHub Releases, kiểm tra mã SHA-256 rồi mở trình cài đặt của Android. Địa chỉ tải chỉ chấp nhận HTTPS thuộc tên miền GitHub. Chức năng kiểm tra cập nhật có trên **màn đăng nhập** (không cần tài khoản) và trong **Tài khoản**.
 
 ## Cài đặt
 
@@ -34,7 +34,7 @@ App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bả
 
 ## Quyền riêng tư
 
-App không dùng dịch vụ phân tích hay quảng cáo. Token đăng nhập được lưu trong kho bảo mật của thiết bị. Dữ liệu hiện trường chỉ gửi tới máy chủ API nội bộ do đơn vị cấu hình khi build. Tài khoản mở offline chỉ được kiểm tra cục bộ; mật khẩu không lưu dạng văn bản trong APK.
+App không dùng dịch vụ phân tích hay quảng cáo. Token đăng nhập được lưu trong kho bảo mật của thiết bị. Dữ liệu hiện trường chỉ gửi tới máy chủ API nội bộ do đơn vị cấu hình khi build. App không lưu tài khoản cục bộ để đăng nhập; mật khẩu không lưu trong APK.
 
 ## Phạm vi repository
 
