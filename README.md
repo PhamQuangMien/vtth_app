@@ -5,19 +5,20 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.15** (versionCode 16), cho Android 7 trở lên.
+- Bản hiện tại: **1.0.16** (versionCode 17), cho Android 7 trở lên.
 - APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản phát hành dùng khóa ký production.
 
 ## Chức năng
 
-- Đăng nhập bằng tài khoản được phân quyền, chỉ thấy kho được giao.
+- Đăng nhập bằng tài khoản được phân quyền, chỉ thấy kho được giao. Mỗi lần mở ứng dụng phải đăng nhập lại; phiên chỉ giữ trong bộ nhớ và không lưu token trên thiết bị.
 - Giao diện mobile xanh–trắng dạng sóng nước, thẻ bo tròn, thanh điều hướng dưới; tối ưu thao tác một tay.
-- Khi không kết nối được máy chủ, màn đăng nhập vẫn có nút **Kiểm tra cập nhật** để tải bản mới; dữ liệu kho, vị trí và danh mục không tải ở chế độ offline.
+- Màn đăng nhập có nút **Kiểm tra cập nhật** dùng được khi máy chủ nội bộ không kết nối.
+- Sau khi đăng nhập, app lưu dữ liệu kho/vị trí/danh mục đã tải. Khi mất mạng vẫn xem, sửa mô tả, chụp ảnh, thêm/bỏ hạng mục và đưa thao tác vào hàng đợi đồng bộ.
 - Xem và cập nhật ảnh bìa kho.
 - Vị trí kho hỗ trợ **nhiều ảnh**: chuyển slide, xem thumbnail, mở popup xem tất cả ảnh và xóa từng ảnh.
 - Cập nhật tên/mô tả vị trí và đánh giá hiện trường; bấm **Cập nhật** ở đầu trang để lưu, không tự lưu khi đang nhập.
 - Chọn hạng mục lưu trữ theo cây danh mục tổng hợp, có tìm kiếm và ghi chú vị trí đang lưu.
-- Hàng đợi thao tác: ghi chú, hạng mục và ảnh được lưu trên máy và gửi lại khi có kết nối máy chủ.
+- Hàng đợi thao tác: ghi chú, hạng mục và ảnh được lưu trên máy và gửi lại khi có kết nối máy chủ. Kho hoặc danh mục chưa từng tải vẫn cần kết nối lần đầu; tạo vị trí mới và đổi ảnh bìa kho cũng cần máy chủ.
 - Thanh menu dưới gồm **Kho**, **Đồng bộ**, **Tài khoản**.
 - Tra cứu danh mục vật tư tổng hợp và kiểm tra cập nhật trong **Tài khoản**.
 
@@ -29,13 +30,13 @@ App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bả
 
 1. Tải APK từ mục Releases.
 2. Mở tệp và cho phép cài đặt từ nguồn không xác định nếu Android yêu cầu.
-3. Nếu đang dùng bản 1.0.14 trở về trước (ký debug), gỡ app cũ rồi cài bản 1.0.15. Thao tác chờ chưa đồng bộ sẽ mất, nên đồng bộ trước khi gỡ.
+3. Các bản từ 1.0.15 dùng cùng khóa ký production nên cài đè được. Nếu đang dùng bản 1.0.14 trở về trước (ký debug), gỡ app cũ rồi cài bản mới; thao tác chờ chưa đồng bộ sẽ mất, nên đồng bộ trước khi gỡ.
 4. Địa chỉ API máy chủ nội bộ được cố định khi build; liên hệ quản trị để nhận bản cài phù hợp.
 5. Tính năng nhiều ảnh vị trí cần máy chủ API đã cập nhật bản website tương ứng; bản API cũ vẫn hiển thị được một ảnh đại diện.
 
 ## Quyền riêng tư
 
-App không dùng dịch vụ phân tích hay quảng cáo. Token đăng nhập được lưu trong kho bảo mật của thiết bị. Dữ liệu hiện trường chỉ gửi tới máy chủ API nội bộ do đơn vị cấu hình khi build. App không lưu tài khoản cục bộ để đăng nhập; mật khẩu không lưu trong APK.
+App không dùng dịch vụ phân tích hay quảng cáo. Phiên đăng nhập chỉ giữ trong bộ nhớ và mất khi thoát ứng dụng; token không ghi xuống thiết bị. Dữ liệu kho đã tải được lưu cục bộ theo tài khoản để dùng ngoại tuyến. Dữ liệu hiện trường chỉ gửi tới máy chủ API nội bộ do đơn vị cấu hình khi build. App không lưu tài khoản cục bộ để đăng nhập; mật khẩu không lưu trong APK.
 
 ## Phạm vi repository
 

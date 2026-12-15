@@ -1,16 +1,16 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.15",
+  "versionCode": 17,
+  "versionName": "1.0.16",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.15.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.15/lighting-warehouse-1.0.15.apk",
-  "sha256": "7081cc35192b82936ec5a68cfe198c0875f078ac1702bb1be7c9c0f3929c942a",
+  "artifactName": "lighting-warehouse-1.0.16.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.16/lighting-warehouse-1.0.16.apk",
+  "sha256": "58f2c0ea24ec15cdcc8492965a96641deaf45e0995e09c6031242cdcfc21bf42",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Chuyển sang khóa ký production cho bản phát hành chính thức.",
-    "Cập nhật địa chỉ máy chủ API nội bộ.",
-    "Giữ kiểm tra cập nhật trước đăng nhập và bỏ tài khoản offline cục bộ.",
-    "Bản cũ ký debug cần gỡ trước khi cài bản 1.0.15."
+    "Bắt đăng nhập lại mỗi lần mở ứng dụng; phiên không lưu trên thiết bị.",
+    "Lưu dữ liệu kho đã tải để xem và thao tác khi mất mạng.",
+    "Cho phép sửa mô tả, chụp ảnh, thêm/bỏ hạng mục ngoại tuyến và đồng bộ khi có mạng.",
+    "Đổi tên hiển thị màn đăng nhập: LIGHTING WAREHOUSE / Kho vật tư Chiếu sáng đô thị."
   ],
   "publishedAt": "2026-12-15"
 }
