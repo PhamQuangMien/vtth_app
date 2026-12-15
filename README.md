@@ -5,8 +5,8 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.14** (versionCode 15), cho Android 7 trở lên.
-- APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản này dùng khóa debug để kiểm thử nội bộ.
+- Bản hiện tại: **1.0.15** (versionCode 16), cho Android 7 trở lên.
+- APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản phát hành dùng khóa ký production.
 
 ## Chức năng
 
@@ -29,8 +29,9 @@ App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bả
 
 1. Tải APK từ mục Releases.
 2. Mở tệp và cho phép cài đặt từ nguồn không xác định nếu Android yêu cầu.
-3. Địa chỉ API máy chủ nội bộ được cố định khi build; liên hệ quản trị để nhận bản cài phù hợp.
-4. Tính năng nhiều ảnh vị trí cần máy chủ API đã cập nhật bản website tương ứng; bản API cũ vẫn hiển thị được một ảnh đại diện.
+3. Nếu đang dùng bản 1.0.14 trở về trước (ký debug), gỡ app cũ rồi cài bản 1.0.15. Thao tác chờ chưa đồng bộ sẽ mất, nên đồng bộ trước khi gỡ.
+4. Địa chỉ API máy chủ nội bộ được cố định khi build; liên hệ quản trị để nhận bản cài phù hợp.
+5. Tính năng nhiều ảnh vị trí cần máy chủ API đã cập nhật bản website tương ứng; bản API cũ vẫn hiển thị được một ảnh đại diện.
 
 ## Quyền riêng tư
 

@@ -1,15 +1,16 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
+  "versionCode": 16,
+  "versionName": "1.0.15",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.14.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.14/lighting-warehouse-1.0.14.apk",
-  "sha256": "74b541c4e23cb50febf68043b05b799c1aea9c201138a87bd89fdfa8bcf325cc",
+  "artifactName": "lighting-warehouse-1.0.15.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.15/lighting-warehouse-1.0.15.apk",
+  "sha256": "7081cc35192b82936ec5a68cfe198c0875f078ac1702bb1be7c9c0f3929c942a",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Thêm nút Kiểm tra cập nhật ngay trên màn đăng nhập, dùng được trước khi đăng nhập.",
-    "Bỏ đăng nhập bằng tài khoản offline cục bộ; đăng nhập bằng tài khoản được cấp.",
-    "Gọn các ghi chú dài dòng; giữ nguyên luồng kho, đồng bộ và hàng đợi."
+    "Chuyển sang khóa ký production cho bản phát hành chính thức.",
+    "Cập nhật địa chỉ máy chủ API nội bộ.",
+    "Giữ kiểm tra cập nhật trước đăng nhập và bỏ tài khoản offline cục bộ.",
+    "Bản cũ ký debug cần gỡ trước khi cài bản 1.0.15."
   ],
   "publishedAt": "2026-12-15"
 }
