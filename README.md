@@ -5,7 +5,7 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.17** (versionCode 18), cho Android 7 trở lên.
+- Bản hiện tại: **1.0.18** (versionCode 19), cho Android 7 trở lên.
 - APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản phát hành dùng khóa ký production.
 
 ## Chức năng
@@ -14,7 +14,7 @@
 - Giao diện mobile xanh–trắng dạng sóng nước, thẻ bo tròn, thanh điều hướng dưới; tối ưu thao tác một tay.
 - Màn đăng nhập có nút **Kiểm tra cập nhật** dùng được khi máy chủ nội bộ không kết nối.
 - Sau khi đăng nhập, app lưu dữ liệu kho/vị trí/danh mục đã tải. Khi mất mạng vẫn xem, sửa mô tả, chụp ảnh, thêm/bỏ hạng mục và đưa thao tác vào hàng đợi đồng bộ.
-- Xem và cập nhật ảnh bìa kho.
+- Xem và cập nhật ảnh bìa kho; nút chụp/chọn ảnh bìa lớn, có màu nổi bật.
 - Vị trí kho hỗ trợ **nhiều ảnh**: chuyển slide, xem thumbnail, mở popup xem tất cả ảnh và xóa từng ảnh. Nút quay lại và các nút chụp/chọn/xóa ảnh được làm lớn, có màu nổi bật để dễ thao tác ngoài hiện trường.
 - Cập nhật tên/mô tả vị trí và đánh giá hiện trường; bấm **Cập nhật** ở đầu trang để lưu, không tự lưu khi đang nhập.
 - Chọn hạng mục lưu trữ theo cây danh mục tổng hợp, có tìm kiếm và ghi chú vị trí đang lưu.

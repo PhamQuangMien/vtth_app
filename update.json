@@ -1,14 +1,13 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
+  "versionCode": 19,
+  "versionName": "1.0.18",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.17.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.17/lighting-warehouse-1.0.17.apk",
-  "sha256": "a8f59f75c99822f4344347023a683ebb853815ef37fadc06b8edb050f40cb7fd",
+  "artifactName": "lighting-warehouse-1.0.18.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.18/lighting-warehouse-1.0.18.apk",
+  "sha256": "13a4358bc62b146990c72fd62b2c502b8ba767b821f219f6b5880b25d85fd801",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Nút quay lại trong chi tiết kho lớn, trắng và dễ nhận biết hơn.",
-    "Nút chụp ảnh, chọn ảnh và xóa ảnh trong chi tiết vị trí lớn hơn, có màu nổi bật."
+    "Đồng bộ nút chụp ảnh và chọn ảnh bìa kho với nút ảnh vị trí: lớn hơn, màu blue/aqua, viền trắng và đổ bóng."
   ],
   "publishedAt": "2026-12-15"
 }
