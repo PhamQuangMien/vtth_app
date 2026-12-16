@@ -1,13 +1,14 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.18",
+  "versionCode": 20,
+  "versionName": "1.0.19",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.18.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.18/lighting-warehouse-1.0.18.apk",
-  "sha256": "13a4358bc62b146990c72fd62b2c502b8ba767b821f219f6b5880b25d85fd801",
+  "artifactName": "lighting-warehouse-1.0.19.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.19/lighting-warehouse-1.0.19.apk",
+  "sha256": "296b2a4f13dc56bb68590f0c72591b2c01d16606f04006f834d6e4818645f6f9",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Đồng bộ nút chụp ảnh và chọn ảnh bìa kho với nút ảnh vị trí: lớn hơn, màu blue/aqua, viền trắng và đổ bóng."
+    "Đổi địa chỉ máy chủ API của app sang https://vtth.22web.org và kết nối qua HTTPS.",
+    "Giữ nguyên giao diện, đăng nhập, dữ liệu đệm ngoại tuyến và hàng đợi đồng bộ của bản 1.0.18."
   ],
-  "publishedAt": "2026-12-15"
+  "publishedAt": "2026-12-16"
 }

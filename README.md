@@ -5,14 +5,14 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.18** (versionCode 19), cho Android 7 trở lên.
+- Bản hiện tại: **1.0.19** (versionCode 20), cho Android 7 trở lên.
 - APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản phát hành dùng khóa ký production.
 
 ## Chức năng
 
 - Đăng nhập bằng tài khoản được phân quyền, chỉ thấy kho được giao. Mỗi lần mở ứng dụng phải đăng nhập lại; phiên chỉ giữ trong bộ nhớ và không lưu token trên thiết bị.
 - Giao diện mobile xanh–trắng dạng sóng nước, thẻ bo tròn, thanh điều hướng dưới; tối ưu thao tác một tay.
-- Màn đăng nhập có nút **Kiểm tra cập nhật** dùng được khi máy chủ nội bộ không kết nối.
+- Màn đăng nhập có nút **Kiểm tra cập nhật** dùng được khi chưa kết nối được máy chủ API.
 - Sau khi đăng nhập, app lưu dữ liệu kho/vị trí/danh mục đã tải. Khi mất mạng vẫn xem, sửa mô tả, chụp ảnh, thêm/bỏ hạng mục và đưa thao tác vào hàng đợi đồng bộ.
 - Xem và cập nhật ảnh bìa kho; nút chụp/chọn ảnh bìa lớn, có màu nổi bật.
 - Vị trí kho hỗ trợ **nhiều ảnh**: chuyển slide, xem thumbnail, mở popup xem tất cả ảnh và xóa từng ảnh. Nút quay lại và các nút chụp/chọn/xóa ảnh được làm lớn, có màu nổi bật để dễ thao tác ngoài hiện trường.
@@ -31,12 +31,12 @@ App đọc tệp [`update.json`](update.json), so sánh `versionCode` với bả
 1. Tải APK từ mục Releases.
 2. Mở tệp và cho phép cài đặt từ nguồn không xác định nếu Android yêu cầu.
 3. Các bản từ 1.0.15 dùng cùng khóa ký production nên cài đè được. Nếu đang dùng bản 1.0.14 trở về trước (ký debug), gỡ app cũ rồi cài bản mới; thao tác chờ chưa đồng bộ sẽ mất, nên đồng bộ trước khi gỡ.
-4. Địa chỉ API máy chủ nội bộ được cố định khi build; liên hệ quản trị để nhận bản cài phù hợp.
+4. App kết nối máy chủ API qua HTTPS tại `vtth.22web.org`. Địa chỉ máy chủ được cố định khi build; bản cài chính thức do đơn vị phát hành đã trỏ sẵn máy chủ của đơn vị.
 5. Tính năng nhiều ảnh vị trí cần máy chủ API đã cập nhật bản website tương ứng; bản API cũ vẫn hiển thị được một ảnh đại diện.
 
 ## Quyền riêng tư
 
-App không dùng dịch vụ phân tích hay quảng cáo. Phiên đăng nhập chỉ giữ trong bộ nhớ và mất khi thoát ứng dụng; token không ghi xuống thiết bị. Dữ liệu kho đã tải được lưu cục bộ theo tài khoản để dùng ngoại tuyến. Dữ liệu hiện trường chỉ gửi tới máy chủ API nội bộ do đơn vị cấu hình khi build. App không lưu tài khoản cục bộ để đăng nhập; mật khẩu không lưu trong APK.
+App không dùng dịch vụ phân tích hay quảng cáo. Phiên đăng nhập chỉ giữ trong bộ nhớ và mất khi thoát ứng dụng; token không ghi xuống thiết bị. Dữ liệu kho đã tải được lưu cục bộ theo tài khoản để dùng ngoại tuyến. Dữ liệu hiện trường chỉ gửi tới máy chủ API của đơn vị qua HTTPS (mặc định `vtth.22web.org`). App không lưu tài khoản cục bộ để đăng nhập; mật khẩu không lưu trong APK.
 
 ## Phạm vi repository
 
