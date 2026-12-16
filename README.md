@@ -5,7 +5,7 @@
 ## Tải bản mới nhất
 
 - [GitHub Releases](https://github.com/PhamQuangMien/vtth_app/releases/latest)
-- Bản hiện tại: **1.0.19** (versionCode 20), cho Android 7 trở lên.
+- Bản hiện tại: **1.0.20** (versionCode 21), cho Android 7 trở lên.
 - APK chỉ hỗ trợ kiến trúc **arm64-v8a** (điện thoại Android hiện đại). Bản phát hành dùng khóa ký production.
 
 ## Chức năng

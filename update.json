@@ -1,14 +1,15 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
+  "versionCode": 21,
+  "versionName": "1.0.20",
   "packageId": "vn.vtth.vtth_kho",
-  "artifactName": "lighting-warehouse-1.0.19.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.19/lighting-warehouse-1.0.19.apk",
-  "sha256": "296b2a4f13dc56bb68590f0c72591b2c01d16606f04006f834d6e4818645f6f9",
+  "artifactName": "lighting-warehouse-1.0.20.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/vtth_app/releases/download/v1.0.20/lighting-warehouse-1.0.20.apk",
+  "sha256": "de2de18f3385c304747782de243c6461104df655541713daeb072ad409072bad",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Đổi địa chỉ máy chủ API của app sang https://vtth.22web.org và kết nối qua HTTPS.",
-    "Giữ nguyên giao diện, đăng nhập, dữ liệu đệm ngoại tuyến và hàng đợi đồng bộ của bản 1.0.18."
+    "Sửa lỗi đăng nhập \"Lỗi máy chủ (200)\" khi máy chủ sau lớp chống bot của hosting: app tự giải thử thách cookie của hosting rồi gửi lại request.",
+    "Ảnh kho và ảnh vị trí tải được qua lớp chống bot tương tự thay vì chỉ hiện nền thay thế.",
+    "Giữ nguyên máy chủ https://vtth.22web.org, giao diện, dữ liệu đệm ngoại tuyến và hàng đợi đồng bộ."
   ],
   "publishedAt": "2026-12-16"
 }
